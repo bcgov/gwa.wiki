@@ -32,7 +32,7 @@ Background Information:
 
 - [Step 3: Request API access](#step-3-request-api-access)
 
-- [Step 4: Receive an API key](#step-3-receive an API key)
+- [Step 4: Receive an API key](#step-3-receive-an-api-key)
 
 ---
 
