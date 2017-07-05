@@ -1,1 +1,191 @@
 Welcome to the gwa wiki!
+**Developer Guide**
+
+**Requesting and managing developer API keys**
+
+Contents
+
+[Developer API key application]()
+
+[Developer API keys]()
+
+[BC Government on GitHub]()
+
+[BC Data Catalogue (BCDC)]()
+
+[Getting Started]()
+
+[Step 1: Get a GitHub account]()
+
+[Step 2: Register with the DataBC API Gateway]()
+
+[Step 3: Authorize with your GitHub account]()
+
+[Step 4: Explore the API key app]()
+
+[Step 5: Enable API keys]()
+
+[Requesting a developer API key]()
+
+[Step 1: Find an API6]()
+
+[Step 2: Navigate to the API console. 7]()
+
+[Step 3: Request API key access. 8]()
+
+
+### [Developer API key application]()
+
+
+DataBC offers an API gateway for use with APIs owned and managed by the Province of
+BC.  Various services are available for
+different users. For example, users include DataBC system administrators, BC
+Government API owners, and developers. 
+
+Developers with a GitHub account can manage, request and replace API keys through a web
+interface. Specifically the web application is called the Developer API key
+app.
+
+If you wish to begin using this application, follow the instructions below.
+
+### [Developer API keys]()
+
+
+For APIs that require a key, and where approved by API owners, the Province of B.C.
+enables access to developer API keys. A key is unique to each individual
+developer and provides the ability to make up to 2 requests per second. API keys are non-transferable and can be replaced if you notice unauthorized use. If you experience any issues with your API key please contact [data@gov.bc.ca](mailto:data@gov.bc.ca).
+
+ 
+Developer API keys are designed to support exploration and the development of scripts and
+applications. If you are building an application for the Province of B.C. you
+can use your developer API key for testing and development. Once the application
+code is delivered to the Province of B.C. the respective Ministry will begin to
+make use of their own API key granted to the API(s).
+ 
+
+### [BC Government on GitHub]()
+
+
+The Province of BC is using GitHub ([github.com/bcgov](https://github.com/bcgov)) to store API specifications and
+supporting documentation. Although we provide the main details on all APIs in
+the [BC Data Catalogue](https://catalogue.data.gov.bc.ca/) we also use GitHub for more technical
+information and hosting code. Specific to code we also use GitHub when
+releasing code under an open license.
+
+
+The Province of BC is also using GitHub for issue tracking and [project boards](https://help.github.com/articles/creating-a-project-board/). 
+
+ 
+
+### [BC Data Catalogue (BCDC)]()
+
+ 
+[BCDC](https://catalogue.data.gov.bc.ca/) is an online application that helps users to find, understand and
+explore APIs, Data and Applications. The catalogue also provides contact
+information so that data users can contact Data Custodians for additional
+information if required.   
+  
+
+DataBC manages the BC Data Catalogue software and infrastructure, and delivers
+user training and authorization management.   
+  
+
+Data, APIs and Applications registered and presented through the BC Data
+Catalogue are managed and provided by Data Custodians from across the broader
+public service. The Data Custodial Organizations are visible under the
+Organizations tab.
+
+[Getting Started]()
+
+
+### [Step 1: Get a GitHub account]()
+
+To request developer API keys you require a GitHub account. To create a free GitHub account, follow the instructions at [github.com/join](https://github.com/join).
+
+ 
+
+### [Step 2: Register with the DataBC API Gateway]()
+
+To register with the API Gateway you simply need to join one of the
+following GitHub organizations.
+
+- [bcgov](https://github.com/bcgov)
+
+- [BCDevExchange](https://bcdevexchange.org/authentication/government)
+
+
+### [Step 3: Authorize with your GitHub account]()
+
+
+Visit the URL below, log in with your GitHub account and authorize API
+gateway administration (gwa).
+
+[https://gwa.apps.gov.bc.ca/](https://gwa.apps.gov.bc.ca/)
+
+
+Figure 1: Authorize with your GitHub account
+
+### [Step 4: Explore the API key app]()
+
+Once you have authorized gwa, you will see the API keys page. You will
+also see your GitHub ID on the top right of the screen next to the log out
+button.
+
+ 
+
+Figure 2: Application interface
+
+As your API key is granted access to APIs, you will see them listed
+under ‘Applications’
+
+Figure 3: API list
+
+
+### [Step 5: Enable API keys]()
+
+Review the [Terms of Use](http://www2.gov.bc.ca/gov/content/data/open-data/api-terms-of-use-for-ogl-information) and check to box to activate the ability to generate developer API keys.
+
+After clicking on ‘Create API Key’ you will see your API key at the top
+of the screen which has access granted to the APIs listed below.
+
+Figure 4:Developer API key
+
+If you need to replace your API key with a new one, you can click on ‘Replace API Key’.
+ 
+## [Requesting a developer API key]()
+
+### [Step 1: Find an API]()
+
+ 
+
+Navigate to
+the [BC
+Data Catalogue](https://catalogue.data.gov.bc.ca/dataset?type=WebService&download_audience=Public)at the URL
+below or through the [DataBC homepage](https://data.gov.bc.ca/). And search for an API. You can search for an
+API using a keyword search or by filtering on the ‘Web Service / API’ dataset
+type. Once you find an API, click on the title to open the metadata record.
+
+
+[https://catalogue.data.gov.bc.ca/](https://catalogue.data.gov.bc.ca/)
+
+
+
+Figure 5: BC Data Catalogue (BCDC)
+
+
+### [Step 2: Navigate to the API console]()
+
+Within the ‘Data and Resources’ section of the API metadata record click on ‘API Console’.
+The API console will allow you to test the API, explore its resources and
+parameters. 
+
+Not all APIs require keys, however, those that do will have a _______________________
+
+
+Figure 6: Data and Resources list
+
+
+### [Step 3: Request API key access]()
+
+
+This section will be written once the new UI code is in BCDC. Will show the workflow to have an API access granted to your API key.
