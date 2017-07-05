@@ -32,6 +32,7 @@ Background Information:
 
 - [Step 3: Request API key access](#step-3-request-api-key-access)
 
+---
 
 ## Developer API key application
 
