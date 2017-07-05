@@ -170,12 +170,13 @@ Within the ‘Data and Resources’ section of the API metadata record click on 
 The API console will allow you to test the API, explore its resources and
 parameters. 
 
-Not all APIs require keys, however, those that do will have a _______________________
-
-
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Resources.jpg)
 Figure 5: Data and Resources list
 
+Not all APIs require keys, however, those that do will have a button labelled 'Get API Key'
+
+![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Resources.jpg)
+Figure 6: Get API Key
 
 ### Step 3: Request API key access
 
