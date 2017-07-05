@@ -119,7 +119,7 @@ gateway administration (gwa).
 
 [https://gwa.apps.gov.bc.ca/](https://gwa.apps.gov.bc.ca/)
 
-
+![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Auth.jpg)
 Figure 1: Authorize with your GitHub account
 
 ### Step 4 Explore the API key app
