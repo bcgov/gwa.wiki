@@ -1,6 +1,8 @@
 # Requesting and Managing API keys
 
-Contents
+### Contents
+
+## Overview
 
 [Developer API key application](#developer-api-key-application)
 
@@ -10,7 +12,7 @@ Contents
 
 [BC Data Catalogue](#bc-data-catalogue)
 
-[Getting Started](#getting-started)
+[## Getting Started](#getting-started)
 
 [Step 1: Get a GitHub account](#step-1-get-a-github-account)
 
