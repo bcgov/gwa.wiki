@@ -175,7 +175,7 @@ Figure 5: Data and Resources list
 
 Not all APIs require keys, however, those that do will have a button labelled 'Get API Key'
 
-![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Get_Key.jpg)
+![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Get_Key.JPG)
 Figure 6: Get API Key
 
 ### Step 3: Request API key access
