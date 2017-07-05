@@ -1,6 +1,5 @@
 # Requesting and Managing API keys
 
-### Contents
 
 Background Information:
 
