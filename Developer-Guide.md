@@ -26,7 +26,7 @@ Background Information:
 
 [Requesting a developer API key](#requesting-a-developer-api-key)
 
-- [Step 1: Discovery](#step-1-discovery)
+- [Step 1: Discover](#step-1-discover)
 
 - [Step 2: Learn and Experiment](#step-2-learn-and-experiment)
 
@@ -158,7 +158,7 @@ If you need to replace your API key with a new one, you can click on ‘Replace 
  
 ## Requesting a developer API key
 
-### Step 1: Discovery
+### Step 1: Discover
 
 Navigate to the [BC Data Catalogue](https://catalogue.data.gov.bc.ca/dataset?type=WebService&download_audience=Public)at the URL below or through the [DataBC homepage](https://data.gov.bc.ca/) and discover for an API. You can search for an
 API using a keyword search or by filtering on the ‘Web Service / API’ dataset type. Once you find an API, click on the title to open the metadata record.
