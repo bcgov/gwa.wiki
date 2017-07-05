@@ -10,25 +10,25 @@ Contents
 
 [BC Data Catalogue](#bc-data-catalogue)
 
-[Getting Started](#)
+[Getting Started](#getting-started)
 
-[Step 1: Get a GitHub account](#)
+[Step 1: Get a GitHub account](#step-1-get-a-github-account)
 
-[Step 2: Register with the DataBC API Gateway](#)
+[Step 2: Register with the DataBC API Gateway](#step-2-register-with-the-databc-api-gateway)
 
-[Step 3: Authorize with your GitHub account](#)
+[Step 3: Authorize with your GitHub account](#step-3-authorize-with-your-github-account)
 
-[Step 4: Explore the API key app](#)
+[Step 4: Explore the API key app](#step-4-explore-the-api-key-app)
 
-[Step 5: Enable API keys](#)
+[Step 5: Enable API keys](#step-5-enable-api-keys)
 
-[Requesting a developer API key](#)
+[Requesting a developer API key](#requesting-a-developer-api-key)
 
-[Step 1: Find an API](#)
+[Step 1: Find an API](#step-1-find-an-api)
 
-[Step 2: Navigate to the API console](#)
+[Step 2: Navigate to the API console](#step-2-navigate-to-the-api-console)
 
-[Step 3: Request API key access](#)
+[Step 3: Request API key access](#step-3-request-api-key-access)
 
 
 ## Developer API key application
@@ -92,16 +92,16 @@ Catalogue are managed and provided by Data Custodians from across the broader
 public service. The Data Custodial Organizations are visible under the
 Organizations tab.
 
-[Getting Started]()
+## Getting Started
 
 
-### [Step 1: Get a GitHub account]()
+### Step 1 Get a GitHub account
 
 To request developer API keys you require a GitHub account. To create a free GitHub account, follow the instructions at [github.com/join](https://github.com/join).
 
  
 
-### [Step 2: Register with the DataBC API Gateway]()
+### Step 2 Register with the DataBC API Gateway
 
 To register with the API Gateway you simply need to join one of the
 following GitHub organizations.
@@ -111,7 +111,7 @@ following GitHub organizations.
 - [BCDevExchange](https://bcdevexchange.org/authentication/government)
 
 
-### [Step 3: Authorize with your GitHub account]()
+### Step 3 Authorize with your GitHub account
 
 
 Visit the URL below, log in with your GitHub account and authorize API
@@ -122,7 +122,7 @@ gateway administration (gwa).
 
 Figure 1: Authorize with your GitHub account
 
-### [Step 4: Explore the API key app]()
+### Step 4 Explore the API key app
 
 Once you have authorized gwa, you will see the API keys page. You will
 also see your GitHub ID on the top right of the screen next to the log out
@@ -138,7 +138,7 @@ under ‘Applications’
 Figure 3: API list
 
 
-### [Step 5: Enable API keys]()
+### Step 5 Enable API keys
 
 Review the [Terms of Use](http://www2.gov.bc.ca/gov/content/data/open-data/api-terms-of-use-for-ogl-information) and check to box to activate the ability to generate developer API keys.
 
@@ -149,19 +149,15 @@ Figure 4:Developer API key
 
 If you need to replace your API key with a new one, you can click on ‘Replace API Key’.
  
-## [Requesting a developer API key]()
+## Requesting a developer API key
 
-### [Step 1: Find an API]()
+### Step 1: Find an API
 
  
 
-Navigate to
-the [BC
-Data Catalogue](https://catalogue.data.gov.bc.ca/dataset?type=WebService&download_audience=Public)at the URL
-below or through the [DataBC homepage](https://data.gov.bc.ca/). And search for an API. You can search for an
+Navigate to the [BC Data Catalogue](https://catalogue.data.gov.bc.ca/dataset?type=WebService&download_audience=Public)at the URL below or through the [DataBC homepage](https://data.gov.bc.ca/). And search for an API. You can search for an
 API using a keyword search or by filtering on the ‘Web Service / API’ dataset
 type. Once you find an API, click on the title to open the metadata record.
-
 
 [https://catalogue.data.gov.bc.ca/](https://catalogue.data.gov.bc.ca/)
 
@@ -170,7 +166,7 @@ type. Once you find an API, click on the title to open the metadata record.
 Figure 5: BC Data Catalogue (BCDC)
 
 
-### [Step 2: Navigate to the API console]()
+### Step 2: Navigate to the API console
 
 Within the ‘Data and Resources’ section of the API metadata record click on ‘API Console’.
 The API console will allow you to test the API, explore its resources and
@@ -182,7 +178,7 @@ Not all APIs require keys, however, those that do will have a __________________
 Figure 6: Data and Resources list
 
 
-### [Step 3: Request API key access]()
+### Step 3: Request API key access
 
 
 This section will be written once the new UI code is in BCDC. Will show the workflow to have an API access granted to your API key.
