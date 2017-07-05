@@ -1,17 +1,14 @@
-Welcome to the gwa wiki!
-**Developer Guide**
-
-**Requesting and managing developer API keys**
+# Requesting and Managing API keys
 
 Contents
 
 [Developer API key application](#developer-api-key-application)
 
-[Developer API keys](#)
+[Developer API keys](#developer-api-keys)
 
-[BC Government on GitHub](#)
+[BC Government on GitHub](#bc-government-on-github)
 
-[BC Data Catalogue (BCDC)](#)
+[BC Data Catalogue](#bc-data-catalogue)
 
 [Getting Started](#)
 
@@ -48,7 +45,7 @@ app.
 
 If you wish to begin using this application, follow the instructions below.
 
-### [Developer API keys]()
+### Developer API keys
 
 
 For APIs that require a key, and where approved by API owners, the Province of B.C.
@@ -63,7 +60,7 @@ code is delivered to the Province of B.C. the respective Ministry will begin to
 make use of their own API key granted to the API(s).
  
 
-### [BC Government on GitHub]()
+### BC Government on GitHub
 
 
 The Province of BC is using GitHub ([github.com/bcgov](https://github.com/bcgov)) to store API specifications and
@@ -77,7 +74,7 @@ The Province of BC is also using GitHub for issue tracking and [project boards](
 
  
 
-### [BC Data Catalogue (BCDC)]()
+### BC Data Catalogue
 
  
 [BCDC](https://catalogue.data.gov.bc.ca/) is an online application that helps users to find, understand and
