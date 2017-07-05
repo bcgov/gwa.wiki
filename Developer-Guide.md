@@ -4,13 +4,13 @@
 
 Background Information:
 
-[Developer API key application](#developer-api-key-application)
+- [Developer API key application](#developer-api-key-application)
 
-[Developer API keys](#developer-api-keys)
+- [Developer API keys](#developer-api-keys)
 
-[BC Government on GitHub](#bc-government-on-github)
+- [BC Government on GitHub](#bc-government-on-github)
 
-[BC Data Catalogue](#bc-data-catalogue)
+- [BC Data Catalogue](#bc-data-catalogue)
 
 
 Instructions:
