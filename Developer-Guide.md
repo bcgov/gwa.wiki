@@ -28,7 +28,7 @@ Background Information:
 
 - [Step 1: Discovery](#step-1-discovery)
 
-- [Step 2: Navigate to the API console](#step-2-navigate-to-the-api-console)
+- [Step 2: Learn and Experiment](#step-2-learn-and-experiment)
 
 - [Step 3: Request API access](#step-3-request-api-access)
 
@@ -166,7 +166,7 @@ API using a keyword search or by filtering on the ‘Web Service / API’ datase
 [https://catalogue.data.gov.bc.ca/](https://catalogue.data.gov.bc.ca/)
 
 
-### Step 2: Navigate to the API console
+### Step 2: Learn and Experiment
 
 Within the ‘Data and Resources’ section of the API metadata record click on ‘API Console’.
 The API console will allow you to test the API, explore its resources and
