@@ -13,27 +13,25 @@ Background Information:
 - [BC Data Catalogue](#bc-data-catalogue)
 
 
-Instructions:
+[Instructions:](#instructions)
 
-[Getting Started](#getting-started)
+- [Step 1: Get a GitHub account](#step-1-get-a-github-account)
 
-[Step 1: Get a GitHub account](#step-1-get-a-github-account)
+- [Step 2: Register with the DataBC API Gateway](#step-2-register-with-the-databc-api-gateway)
 
-[Step 2: Register with the DataBC API Gateway](#step-2-register-with-the-databc-api-gateway)
+- [Step 3: Authorize with your GitHub account](#step-3-authorize-with-your-github-account)
 
-[Step 3: Authorize with your GitHub account](#step-3-authorize-with-your-github-account)
+- [Step 4: Explore the API key app](#step-4-explore-the-api-key-app)
 
-[Step 4: Explore the API key app](#step-4-explore-the-api-key-app)
-
-[Step 5: Enable API keys](#step-5-enable-api-keys)
+- [Step 5: Enable API keys](#step-5-enable-api-keys)
 
 [Requesting a developer API key](#requesting-a-developer-api-key)
 
-[Step 1: Find an API](#step-1-find-an-api)
+- [Step 1: Find an API](#step-1-find-an-api)
 
-[Step 2: Navigate to the API console](#step-2-navigate-to-the-api-console)
+- [Step 2: Navigate to the API console](#step-2-navigate-to-the-api-console)
 
-[Step 3: Request API key access](#step-3-request-api-key-access)
+- [Step 3: Request API key access](#step-3-request-api-key-access)
 
 
 ## Developer API key application
@@ -97,7 +95,7 @@ Catalogue are managed and provided by Data Custodians from across the broader
 public service. The Data Custodial Organizations are visible under the
 Organizations tab.
 
-## Getting Started
+## Instructions
 
 
 ### Step 1 Get a GitHub account
