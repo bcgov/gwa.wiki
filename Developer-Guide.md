@@ -26,11 +26,13 @@ Background Information:
 
 [Requesting a developer API key](#requesting-a-developer-api-key)
 
-- [Step 1: Find an API](#step-1-find-an-api)
+- [Step 1: Discovery](#step-1-discovery)
 
 - [Step 2: Navigate to the API console](#step-2-navigate-to-the-api-console)
 
-- [Step 3: Request API key access](#step-3-request-api-key-access)
+- [Step 3: Request API access](#step-3-request-api-access)
+
+- [Step 4: Receive an API key](#step-3-receive an API key)
 
 ---
 
@@ -156,13 +158,10 @@ If you need to replace your API key with a new one, you can click on ‘Replace 
  
 ## Requesting a developer API key
 
-### Step 1: Find an API
+### Step 1: Discovery
 
- 
-
-Navigate to the [BC Data Catalogue](https://catalogue.data.gov.bc.ca/dataset?type=WebService&download_audience=Public)at the URL below or through the [DataBC homepage](https://data.gov.bc.ca/). And search for an API. You can search for an
-API using a keyword search or by filtering on the ‘Web Service / API’ dataset
-type. Once you find an API, click on the title to open the metadata record.
+Navigate to the [BC Data Catalogue](https://catalogue.data.gov.bc.ca/dataset?type=WebService&download_audience=Public)at the URL below or through the [DataBC homepage](https://data.gov.bc.ca/) and discover for an API. You can search for an
+API using a keyword search or by filtering on the ‘Web Service / API’ dataset type. Once you find an API, click on the title to open the metadata record.
 
 [https://catalogue.data.gov.bc.ca/](https://catalogue.data.gov.bc.ca/)
 
@@ -181,6 +180,8 @@ Not all APIs require keys, however, those that do will have a button labelled 'G
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Get_Key.JPG)
 Figure 6: Get API Key
 
-### Step 3: Request API key access
+### Step 3: Request API access
+
+### Step 4: Receive an API key
 
 If the API owner allows developer keys to be generated you will see a pop-up window with your API key. You may be asked to log in with your GitHub account if you have not already.
