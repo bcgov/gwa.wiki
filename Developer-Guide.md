@@ -182,6 +182,8 @@ Figure 6: Get API Key
 
 ### Step 3: Request API access
 
+Scroll down to the 'Additional Information' section of the API metadata record. Send an email to the contact listed to request access to the API. You will need to include your GitHub account name and the API for which you would like a key.
+
 ### Step 4: Receive an API key
 
-If the API owner allows developer keys to be generated you will see a pop-up window with your API key. You may be asked to log in with your GitHub account if you have not already.
+Once you have confirmed that the API owner contacted step 3 has provided you with access you can click the 'Get API key' button shown in figure 6 above. You may be asked to log in with your GitHub account if you have not already.
