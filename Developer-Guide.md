@@ -5,36 +5,36 @@ Welcome to the gwa wiki!
 
 Contents
 
-[Developer API key application]()
+[Developer API key application](#developer-api-key-application)
 
-[Developer API keys]()
+[Developer API keys](#)
 
-[BC Government on GitHub]()
+[BC Government on GitHub](#)
 
-[BC Data Catalogue (BCDC)]()
+[BC Data Catalogue (BCDC)](#)
 
-[Getting Started]()
+[Getting Started](#)
 
-[Step 1: Get a GitHub account]()
+[Step 1: Get a GitHub account](#)
 
-[Step 2: Register with the DataBC API Gateway]()
+[Step 2: Register with the DataBC API Gateway](#)
 
-[Step 3: Authorize with your GitHub account]()
+[Step 3: Authorize with your GitHub account](#)
 
-[Step 4: Explore the API key app]()
+[Step 4: Explore the API key app](#)
 
-[Step 5: Enable API keys]()
+[Step 5: Enable API keys](#)
 
-[Requesting a developer API key]()
+[Requesting a developer API key](#)
 
-[Step 1: Find an API6]()
+[Step 1: Find an API](#)
 
-[Step 2: Navigate to the API console. 7]()
+[Step 2: Navigate to the API console](#)
 
-[Step 3: Request API key access. 8]()
+[Step 3: Request API key access](#)
 
 
-### [Developer API key application]()
+## Developer API key application
 
 
 DataBC offers an API gateway for use with APIs owned and managed by the Province of
