@@ -180,5 +180,4 @@ Figure 6: Get API Key
 
 ### Step 3: Request API key access
 
-
-This section will be written once the new UI code is in BCDC. Will show the workflow to have an API access granted to your API key.
+If the API owner allows developer keys to be generated you will see a pop-up window with your API key.
