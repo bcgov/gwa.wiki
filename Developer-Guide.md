@@ -129,12 +129,13 @@ also see your GitHub ID on the top right of the screen next to the log out
 button.
 
  
-
+![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_UI.jpg)
 Figure 2: Application interface
 
 As your API key is granted access to APIs, you will see them listed
 under ‘Applications’
 
+![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_List.jpg)
 Figure 3: API list
 
 
@@ -145,6 +146,7 @@ Review the [Terms of Use](http://www2.gov.bc.ca/gov/content/data/open-data/api-t
 After clicking on ‘Create API Key’ you will see your API key at the top
 of the screen which has access granted to the APIs listed below.
 
+![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Key.jpg)
 Figure 4:Developer API key
 
 If you need to replace your API key with a new one, you can click on ‘Replace API Key’.
@@ -162,10 +164,6 @@ type. Once you find an API, click on the title to open the metadata record.
 [https://catalogue.data.gov.bc.ca/](https://catalogue.data.gov.bc.ca/)
 
 
-
-Figure 5: BC Data Catalogue (BCDC)
-
-
 ### Step 2: Navigate to the API console
 
 Within the ‘Data and Resources’ section of the API metadata record click on ‘API Console’.
@@ -175,7 +173,8 @@ parameters.
 Not all APIs require keys, however, those that do will have a _______________________
 
 
-Figure 6: Data and Resources list
+![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Resources.jpg)
+Figure 5: Data and Resources list
 
 
 ### Step 3: Request API key access
