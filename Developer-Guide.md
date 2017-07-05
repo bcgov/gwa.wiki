@@ -2,7 +2,7 @@
 
 ### Contents
 
-## Overview
+Background Information:
 
 [Developer API key application](#developer-api-key-application)
 
@@ -12,7 +12,10 @@
 
 [BC Data Catalogue](#bc-data-catalogue)
 
-[## Getting Started](#getting-started)
+
+Instructions:
+
+[Getting Started](#getting-started)
 
 [Step 1: Get a GitHub account](#step-1-get-a-github-account)
 
