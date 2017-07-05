@@ -180,4 +180,4 @@ Figure 6: Get API Key
 
 ### Step 3: Request API key access
 
-If the API owner allows developer keys to be generated you will see a pop-up window with your API key. You may at this time be asked to log in with your GitHub account if you have not already.
+If the API owner allows developer keys to be generated you will see a pop-up window with your API key. You may be asked to log in with your GitHub account if you have not already.
