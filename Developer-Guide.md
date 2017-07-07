@@ -154,7 +154,7 @@ Review the [Terms of Use](http://www2.gov.bc.ca/gov/content/data/open-data/api-t
 After clicking on ‘Create API Key’ you will see your API key at the top
 of the screen which has access granted to the APIs listed below.
 
-![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Key_2.jpg)
+![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Key_3.jpg)
 Figure 4:Developer API key
 
 If you need to replace your API key with a new one, you can click on ‘Replace API Key’.
