@@ -1,5 +1,6 @@
 # API Management Service Overview
 ![](https://github.com/bcgov/DBC-APIM/blob/master/overview.png)
+Figure 1: Overview
 
 # Requesting and Managing API keys
 
@@ -128,7 +129,7 @@ gateway administration (gwa).
 [https://gwa.apps.gov.bc.ca/](https://gwa.apps.gov.bc.ca/)
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Auth.jpg)
-Figure 1: Authorize with your GitHub account
+Figure 2: Authorize with your GitHub account
 
 ### Step 4 Explore the API key app
 
@@ -138,13 +139,13 @@ button.
 
  
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_UI.jpg)
-Figure 2: Application interface
+Figure 3: Application interface
 
 As your API key is granted access to APIs, you will see them listed
 under ‘Applications’
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_List.jpg)
-Figure 3: API list
+Figure 4: API list
 
 
 ### Step 5 Enable API keys
@@ -155,7 +156,7 @@ After clicking on ‘Create API Key’ you will see your API key at the top
 of the screen which has access granted to the APIs listed below.
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Key_3.jpg)
-Figure 4:Developer API key
+Figure 5:Developer API key
 
 If you need to replace your API key with a new one, you can click on ‘Replace API Key’.
  
@@ -176,12 +177,12 @@ The API console will allow you to test the API, explore its resources and
 parameters. 
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Resources.jpg)
-Figure 5: Data and Resources list
+Figure 6: Data and Resources list
 
 Not all APIs require keys, however, those that do will have a button labelled 'Get API Key'
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Get_Key.JPG)
-Figure 6: Get API Key
+Figure 7: Get API Key
 
 ### Step 3: Request API access
 
@@ -189,4 +190,4 @@ Scroll down to the 'Additional Information' section of the API metadata record. 
 
 ### Step 4: Receive an API key
 
-Once you have confirmed that the API owner contacted step 3 has provided you with access you can click the 'Get API key' button shown in figure 6 above. You may be asked to log in with your GitHub account if you have not already.
+Once you have confirmed that the API owner contacted step 3 has provided you with access you can click the 'Get API key' button shown in figure 7 above. You may be asked to log in with your GitHub account if you have not already.
