@@ -112,12 +112,10 @@ To request developer API keys you require a GitHub account. To create a free Git
 
 ### Step 2 Register with the DataBC API Gateway
 
-To register with the API Gateway you simply need to join one of the
-following GitHub organizations.
+To register with the API Gateway you simply need to join the
+following GitHub organization.
 
 - [bcgov](https://github.com/bcgov)
-
-- [BCDevExchange](https://bcdevexchange.org/authentication/government)
 
 
 ### Step 3 Authorize with your GitHub account
