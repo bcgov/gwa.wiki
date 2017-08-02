@@ -191,4 +191,5 @@ Scroll down to the 'Additional Information' section of the API metadata record. 
 
 Once you have confirmed that the API owner contacted step 3 has provided you with access you can click the 'Get API key' button shown in figure 7 above. You may be asked to log in with your GitHub account if you have not already as well as to authorize the use of your API key.
 
+![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Key_5.jpg)
 Figure 8: Authorize API Console
