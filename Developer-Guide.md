@@ -115,7 +115,7 @@ To request developer API keys you require a GitHub account. To create a free Git
 To register with the API Gateway you simply need to join the
 following GitHub organization.
 
-- [bcgov](https://github.com/bcgov)
+- [bcgov-keygen](https://github.com/bcgov-keygen)
 
 
 ### Step 3 Authorize with your GitHub account
