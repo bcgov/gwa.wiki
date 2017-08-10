@@ -140,19 +140,13 @@ button.
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/API_Keys.JPG)
 Figure 3: Application interface
 
-As your API key is granted access to APIs, you will see them listed
-under ‘Applications’
-
-![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_List.jpg)
-Figure 4: API list
-
 
 ### Step 5 Enable API keys
 
 Review the [Terms of Use](http://www2.gov.bc.ca/gov/content/data/open-data/api-terms-of-use-for-ogl-information) and check to box to activate the ability to generate developer API keys.
 
 After clicking on ‘Create API Key’ you will see your API key at the top
-of the screen which has access granted to the APIs listed below.
+of the screen which has access granted to the APIs listed under 'Applications'.
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/Enable_API_Keys.JPG)
 Figure 5:Developer API key
