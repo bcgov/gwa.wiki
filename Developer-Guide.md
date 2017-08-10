@@ -137,7 +137,7 @@ also see your GitHub ID on the top right of the screen next to the log out
 button.
 
  
-![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_UI.jpg)
+![](https://raw.githubusercontent.com/bcgov/gwa/master/img/API_Keys.jpg)
 Figure 3: Application interface
 
 As your API key is granted access to APIs, you will see them listed
