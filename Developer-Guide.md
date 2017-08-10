@@ -149,7 +149,7 @@ After clicking on ‘Create API Key’ you will see your API key at the top
 of the screen which has access granted to the APIs listed under 'Applications'.
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/Enable_API_Keys.JPG)
-Figure 5:Developer API key
+Figure 4:Developer API key
 
 If you need to replace your API key with a new one, you can click on ‘Replace API Key’.
  
@@ -170,12 +170,12 @@ The API console will allow you to test the API, explore its resources and
 parameters. 
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Resources.jpg)
-Figure 6: Data and Resources list
+Figure 5: Data and Resources list
 
 Not all APIs require keys, however, those that do will have a button labelled 'Get API Key'
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Get_Key.JPG)
-Figure 7: Get API Key
+Figure 6: Get API Key
 
 ### Step 3: Request API access
 
@@ -186,4 +186,4 @@ Scroll down to the 'Additional Information' section of the API metadata record. 
 Once you have confirmed that the API owner contacted step 3 has provided you with access you can click the 'Get API key' button shown in figure 7 above. You may be asked to log in with your GitHub account if you have not already as well as to authorize the use of your API key.
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Key_5.jpg)
-Figure 8: Authorize API Console
+Figure 7: Authorize API Console
