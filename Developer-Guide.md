@@ -61,7 +61,6 @@ For APIs that require a key, and where approved by API owners, the Province of B
 enables access to developer API keys. A key is unique to each individual
 developer and provides the ability to make up to 2 requests per second. API keys are non-transferable and can be replaced if you notice unauthorized use. If you experience any issues with your API key please contact [data@gov.bc.ca](mailto:data@gov.bc.ca).
 
- 
 Developer API keys are designed to support exploration and the development of scripts and
 applications. If you are building an application for the Province of B.C. you
 can use your developer API key for testing and development. Once the application
@@ -85,7 +84,6 @@ The Province of BC is also using GitHub for issue tracking and [project boards](
 
 ### BC Data Catalogue
 
- 
 [BCDC](https://catalogue.data.gov.bc.ca/) is an online application that helps users to find, understand and
 explore APIs, Data and Applications. The catalogue also provides contact
 information so that data users can contact Data Custodians for additional
