@@ -168,8 +168,12 @@ In some cases, API owners allow all developers to have access by default. These 
 
 ### Step 4: Receive an API key
 
-Once you have confirmed that the API owner contacted step 3 has provided you with access you can click the 'Get API key' button shown in figure 7 above. You may be asked to log in with your GitHub account if you have not already as well as to authorize the use of your API key.
+Once you have confirmed that the API owner contacted step 3 has provided you with access you can click the 'Get API key' button shown in the figure above. You may be asked to log in with your GitHub account if you have not already as well as to authorize the use of your API key.
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/Modal_v3.jpg)
 
 Figure 6: Authorize API Console
+
+### Step 5: Write code
+
+You are now able to test the API using an API console and start developing your application.
