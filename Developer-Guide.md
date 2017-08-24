@@ -130,19 +130,19 @@ button.
 
 Review the [Terms of Use](http://www2.gov.bc.ca/gov/content/data/open-data/api-terms-of-use-for-ogl-information) and check to box to activate the ability to generate developer API keys.
 
-After clicking on ‘Create API Key’ you will see your API key at the top
+After clicking on ‘Create API Key’ you will see your API key(s) at the top
 of the screen which has access granted to the APIs listed under 'Applications'.
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/Enable_API_Keys.JPG)
-Figure 3:Developer API key
+Figure 3: Developer API key app
 
 If you need to replace your API key with a new one, you can click on ‘Replace API Key’.
- 
+
 ## Requesting a developer API key
 
 ### Step 1: Discover
 
-Navigate to the [BC Data Catalogue](https://catalogue.data.gov.bc.ca/dataset?type=WebService&download_audience=Public)at the URL below or through the [DataBC homepage](https://data.gov.bc.ca/) and discover for an API. You can search for an
+Navigate to the [BC Data Catalogue](https://catalogue.data.gov.bc.ca/dataset?type=WebService&download_audience=Public)at the URL below or through the [DataBC homepage](https://data.gov.bc.ca/) and discover an API. You can search for an
 API using a keyword search or by filtering on the ‘Web Service / API’ dataset type. Once you find an API, click on the title to open the metadata record.
 
 [https://catalogue.data.gov.bc.ca/](https://catalogue.data.gov.bc.ca/)
