@@ -58,7 +58,7 @@ If you wish to begin using this application, follow the instructions below.
 
 
 For APIs that require a key, and where approved by API owners, the Province of B.C.
-enables access to developer API keys. A key is unique to each individual
+enables access to developer API keys. Keys are unique to each individual
 developer and provides the ability to make up to 2 requests per second. API keys are non-transferable and can be replaced if you notice unauthorized use. If you experience any issues with your API key please contact [data@gov.bc.ca](mailto:data@gov.bc.ca).
 
 Developer API keys are designed to support exploration and the development of scripts and
