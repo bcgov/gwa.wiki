@@ -105,21 +105,18 @@ user training and authorization management.
 To request developer API keys you require a GitHub account. To create a free GitHub account, follow the instructions at [github.com/join](https://github.com/join).
 
 
-### Step 2 Register with the DataBC API Gateway
+### Step 2 Register with the API Gateway
 
 To register with the API Gateway you simply need to join the
-following GitHub organization. You can do this by clicking the 'Get API Key' button in an API console within [BCDC](https://catalogue.data.gov.bc.ca/), and then providing your GitHub ID.
+following GitHub organization. You can do this by clicking the 'Get API Key' button in an API console within [BCDC](https://catalogue.data.gov.bc.ca/), and then providing your GitHub ID. Alternatively, you can join by visiting the [Developer API Key app](https://gwa.apps.gov.bc.ca/) directly.
 
 - [bcgov-keygen](https://github.com/bcgov-keygen)
 
 
-### Step 3 Authorize with your GitHub account
+### Step 3 Authorize your GitHub account
 
 
-Visit the URL below, log in with your GitHub account and authorize API
-gateway administration (gwa).
-
-[https://gwa.apps.gov.bc.ca/](https://gwa.apps.gov.bc.ca/)
+You will receive an email immediately requesting you to confirm the authorization.
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Auth.jpg)
 
@@ -127,7 +124,7 @@ Figure 2: Authorize with your GitHub account
 
 ### Step 4 Explore the API key app
 
-Once you have authorized gwa, you will see the API keys page. You will
+Once you have authorized GWA, you will see the API keys page. You will
 also see your GitHub ID on the top right of the screen next to the log out
 button.
 
