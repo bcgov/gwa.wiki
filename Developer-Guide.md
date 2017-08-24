@@ -164,7 +164,7 @@ Figure 5: Get API Key
 
 ### Step 3: Request API access
 
-In some cases, API owners allow all developers to have access by default. These APIs will automatically be listed for you in the 'Applications' section of the Developer API key app. If the API owner wishes to grant access to individual developers you will need to send the API owner an email. If this is the case, within the API metadata record (BCDC) scroll down to the 'Additional Information' section of the API metadata record. Send an email to the contact listed to request access to the API. You will need to include your GitHub account name and the API for which you would like a key.
+In some cases, API owners allow all developers to have access by default. These APIs will automatically be listed for you in the 'Applications' section of the [Developer API Key app](https://gwa.apps.gov.bc.ca/). If the API owner wishes to grant access to individual developers you will need to send the API owner an email. If this is the case, within the API metadata record ([BCDC](https://catalogue.data.gov.bc.ca/)) scroll down to the 'Additional Information' section of the API metadata record. Send an email to the contact listed to request access to the API. You will need to include your GitHub account name and the API name in the email.
 
 ### Step 4: Receive an API key
 
