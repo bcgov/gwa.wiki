@@ -116,9 +116,6 @@ To register with the API Gateway you simply need to join the
 
 You will receive an email immediately requesting you to confirm the authorization.
 
-![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Auth.jpg)
-
-Figure 2: Authorize with your GitHub account
 
 ### Step 4 Explore the API key app
 
@@ -128,7 +125,7 @@ button.
 
  
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/API_Keys.JPG)
-Figure 3: Application interface
+Figure 2: Application interface
 
 
 ### Step 5 Enable API keys
@@ -139,7 +136,7 @@ After clicking on ‘Create API Key’ you will see your API key at the top
 of the screen which has access granted to the APIs listed under 'Applications'.
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/Enable_API_Keys.JPG)
-Figure 4:Developer API key
+Figure 3:Developer API key
 
 If you need to replace your API key with a new one, you can click on ‘Replace API Key’.
  
@@ -160,12 +157,12 @@ The API console will allow you to test the API, explore its resources and
 parameters. 
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Resources.jpg)
-Figure 5: Data and Resources list
+Figure 4: Data and Resources list
 
 Not all APIs require keys, however, those that do will have a button labelled 'Get API Key'
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Get_Key.JPG)
-Figure 6: Get API Key
+Figure 5: Get API Key
 
 ### Step 3: Request API access
 
@@ -177,4 +174,4 @@ Once you have confirmed that the API owner contacted step 3 has provided you wit
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/Modal_v3.jpg)
 
-Figure 7: Authorize API Console
+Figure 6: Authorize API Console
