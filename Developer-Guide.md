@@ -88,16 +88,14 @@ The Province of BC is also using GitHub for issue tracking and [project boards](
 explore APIs, Data and Applications. The catalogue also provides contact
 information so that data users can contact Data Custodians for additional
 information if required.   
-  
-
-DataBC manages the BC Data Catalogue software and infrastructure, and delivers
-user training and authorization management.   
-  
 
 Data, APIs and Applications registered and presented through the BC Data
-Catalogue are managed and provided by Data Custodians from across the broader
+Catalogue are managed by Data Custodians from across the broader
 public service. The Data Custodial Organizations are visible under the
 Organizations tab.
+
+DataBC manages the BC Data Catalogue software and infrastructure, and delivers
+user training and authorization management.
 
 ## Instructions
 
