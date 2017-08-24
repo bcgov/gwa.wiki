@@ -1,5 +1,5 @@
 # API Management Service Overview
-![](https://github.com/bcgov/DBC-APIM/blob/master/overview.png)
+![](https://raw.githubusercontent.com/bcgov/gwa/master/img/overview.png)
 Figure 1: Overview
 
 # Requesting and Managing API keys
