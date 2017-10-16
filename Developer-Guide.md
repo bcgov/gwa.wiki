@@ -20,7 +20,7 @@ Background Information:
 
 - [Step 1: Get a GitHub account](#step-1-get-a-github-account)
 
-- [Step 2: Register with the DataBC API Gateway](#step-2-register-with-the-databc-api-gateway)
+- [Step 2: Register with the API Gateway](#step-2-register-with-the-api-gateway)
 
 - [Step 3: Authorize with your GitHub account](#step-3-authorize-with-your-github-account)
 
