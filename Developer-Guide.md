@@ -22,7 +22,7 @@ Background Information:
 
 - [Step 2: Register with the API Gateway](#step-2-register-with-the-api-gateway)
 
-- [Step 3: Authorize with your GitHub account](#step-3-authorize-with-your-github-account)
+- [Step 3: Authorize your GitHub account](#step-3-authorize-your-github-account)
 
 - [Step 4: Explore the API key app](#step-4-explore-the-api-key-app)
 
