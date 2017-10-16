@@ -142,7 +142,7 @@ If you need to replace your API key with a new one, you can click on ‘Replace 
 
 ### Step 1: Discover
 
-Navigate to the [BC Data Catalogue](https://catalogue.data.gov.bc.ca/dataset?type=WebService&download_audience=Public)at the URL below or through the [DataBC homepage](https://data.gov.bc.ca/) and discover an API. You can search for an
+Navigate to the [BC Data Catalogue](https://catalogue.data.gov.bc.ca/dataset?type=WebService&download_audience=Public) at the URL below or through the [DataBC homepage](https://data.gov.bc.ca/) and discover an API. You can search for an
 API using a keyword search or by filtering on the ‘Web Service / API’ dataset type. Once you find an API, click on the title to open the metadata record.
 
 [https://catalogue.data.gov.bc.ca/](https://catalogue.data.gov.bc.ca/)
