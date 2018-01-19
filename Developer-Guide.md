@@ -157,9 +157,9 @@ parameters.
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Resources.jpg)
 Figure 4: Data and Resources list
 
-Not all APIs require keys, however, those that do will require you to provide one. You can provide a key automatically by clicking 'Get API Key' and entering your GitHub credentials. You can also manually enter a key by clicking Ènter API Key`.
+Not all APIs require keys, however, those that do will require you to provide one. You can provide a key automatically by clicking 'Get API Key' and entering your GitHub credentials. You can also manually enter a key by clicking 'Enter API Key'.
 
-If you wish to create or delete API keys or review a list of APIs that are available to you click on `Manage API Keys`.
+If you wish to create or delete API keys or review a list of APIs that are available to you click on 'Manage API Keys'.
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Get_Key_2.JPG)
 Figure 5: Get API Key
