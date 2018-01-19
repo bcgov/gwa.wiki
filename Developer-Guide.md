@@ -161,6 +161,8 @@ Not all APIs require keys, however, those that do will require you to provide on
 
 If you wish to create or delete API keys or review a list of APIs that are available to you click on 'Manage API Keys'.
 
+The 'API Key Help' button will take you to this Developer Guide page.
+
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Get_Key_2.JPG)
 Figure 5: Get API Key
 
