@@ -152,7 +152,7 @@ API using a keyword search or by filtering on the ‘Web Service / API’ datase
 
 Within the ‘Data and Resources’ section of the API metadata record click on ‘API Console’.
 The API console will allow you to test the API, explore its resources and
-parameters. You can also use the 'Server' drop-down list to select an environment to test against including delivery, test and production. 
+parameters. You can also use the 'Server' drop-down list to select an environment to test against including delivery, test and production (figure 5). 
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/DEV_Resources.jpg)
 Figure 4: Data and Resources list
