@@ -95,7 +95,7 @@ You can also see the properties listed below.
 If you wish to change the value of these properties email [data@gov.bc.ca](mailto:data@gov.bc.ca) and DataBC will make this change.
 
 
-![AO_Endpoints_detail](https://github.com/bcgov/gwa/blob/master/img/AO-Endpoints-detail.jpg)
+![AO-Endpoints-detail](https://github.com/bcgov/gwa/blob/master/img/AO-Endpoints-detail.jpg)
 Figure 3: Endpoint details page
 
 
@@ -112,7 +112,7 @@ To add a user (i.e. &#39;github\_&lt;account name&gt;&#39;) to the group click o
 
 To remove a user from the group, click the red trash can icon beside their name in the actions column.
 
-![AO_admin](https://github.com/bcgov/gwa/blob/master/img/AO-Groups-Detail.jpg.jpg)
+![AO-Groups-Detail](https://github.com/bcgov/gwa/blob/master/img/AO-Groups-Detail.jpg)
 Figure 5: Group administration
 
 
