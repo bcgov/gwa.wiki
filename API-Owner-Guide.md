@@ -95,7 +95,7 @@ You can also see the properties listed below.
 If you wish to change the value of these properties email [data@gov.bc.ca](mailto:data@gov.bc.ca) and DataBC will make this change.
 
 
-![AO_Endpoints_detail](https://github.com/bcgov/gwa/blob/master/img/AO-Endpoints-details.jpg)
+![AO_Endpoints_detail](https://github.com/bcgov/gwa/blob/master/img/AO-Endpoints-detail.jpg)
 Figure 3: Endpoint details page
 
 
