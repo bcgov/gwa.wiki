@@ -47,7 +47,7 @@ Navigate to [GWA](https://gwa.apps.gov.bc.ca/int/) at the URL below or through t
 
 Logging in will register your account with GWA but not grant access right away. During your first attempt to login you will be denied access. Step 2 will involve DataBC granting access.
 
-![AO_Login](https://gogs.data.gov.bc.ca/DataBC/arch-diagram/raw/master/gwa/img/AO_Login.jpg)
+![AO_Login](https://github.com/bcgov/gwa/blob/master/img/AO-Login.jpg)
 Figure 1: IDIR Login
 
 
@@ -71,7 +71,7 @@ The first page you will see lists the endpoints which you have permissions to ma
 You will also see your IDIR user name listed in the top right corner of the screen. Just next to your user name is a log out button.
 
 
-![AO_Endpoints](https://gogs.data.gov.bc.ca/DataBC/arch-diagram/raw/master/gwa/img/AO_Login.jpg)
+![AO_Endpoints](https://github.com/bcgov/gwa/blob/master/img/AO-Endpoints.jpg)
 Figure 2: API endpoints list
 
 
@@ -95,7 +95,7 @@ You can also see the properties listed below.
 If you wish to change the value of these properties email [data@gov.bc.ca](mailto:data@gov.bc.ca) and DataBC will make this change.
 
 
-![AO_Endpoints_detail](https://gogs.data.gov.bc.ca/DataBC/arch-diagram/raw/master/gwa/img/AO_Login.jpg)
+![AO_Endpoints_detail](https://github.com/bcgov/gwa/blob/master/img/AO-Endpoints-details.jpg)
 Figure 3: Endpoint details page
 
 
@@ -103,7 +103,7 @@ Figure 3: Endpoint details page
 
 By clicking on the &#39;Groups&#39; link at the top of the page you will see a list of groups with access to your endpoint.
 
-![AO_Groups](https://gogs.data.gov.bc.ca/DataBC/arch-diagram/raw/master/gwa/img/AO_Login.jpg)
+![AO_Groups](https://github.com/bcgov/gwa/blob/master/img/AO-Groups.jpg)
 Figure 4: Groups page
 
 By clicking on a group name you will be see the list of users in the group.
@@ -112,7 +112,7 @@ To add a user (i.e. &#39;github\_&lt;account name&gt;&#39;) to the group click o
 
 To remove a user from the group, click the red trash can icon beside their name in the actions column.
 
-![AO_admin](https://gogs.data.gov.bc.ca/DataBC/arch-diagram/raw/master/gwa/img/AO_Login.jpg)
+![AO_admin](https://github.com/bcgov/gwa/blob/master/img/AO-Groups-Detail.jpg.jpg)
 Figure 5: Group administration
 
 
