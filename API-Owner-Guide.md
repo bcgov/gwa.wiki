@@ -90,7 +90,7 @@ You can also see the properties listed below.
 - The date, time and IDIR account for the creation of the endpoint.
 - The host name for your API
 - If the generation of &#39;Developer Keys&#39; is allowed.
-- If groups are enabled. Groups provide you with the ability to grant individual account with access your API.
+- If groups are enabled. Groups provide you with the ability to grant individual account with access your API. If you wish to enable automatic authorization to your API for registered developers, simply disable groups.
 
 If you wish to change the value of these properties email [data@gov.bc.ca](mailto:data@gov.bc.ca) and DataBC will make this change.
 
