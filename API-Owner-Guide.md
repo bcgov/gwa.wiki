@@ -112,7 +112,7 @@ To add a user (i.e. &#39;github\_&lt;account name&gt;&#39;) to the group click o
 
 To remove a user from the group, click the red trash can icon beside their name in the actions column.
 
-If you wish to automatically provide all API key holders with access to your API, do not create groups.
+**If you wish to automatically provide all API key holders with access to your API, do not create groups.**
 
 ![AO-Groups-Detail](https://github.com/bcgov/gwa/blob/master/img/AO-Groups-Detail.jpg)
 Figure 5: Group administration
