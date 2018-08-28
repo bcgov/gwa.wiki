@@ -32,7 +32,7 @@ DataBC offers an API gateway for use with APIs owned and managed by the Province
 
 In order to use GWA you need to have an IDIR account and an API that uses the API Gateway.
 
-If you wish to begin using the API Gateway, please send an email to [data@gov.bc.ca](mailto:data@gov.bc.ca) and we can discuss your requirements.
+If you wish to begin using the API Gateway, log into the [BC Data Catalogue](https://catalogue.data.gov.bc.ca) and click on the 'Register API button'. You will then be taken to an API registration form which is further described in the following [user guide](https://github.com/bcgov/argg-ui/wiki/API-Registration-Guide). Alternatively, please send an email to [data@gov.bc.ca](mailto:data@gov.bc.ca) and we can discuss your requirements.
 
 If your API already uses the API Gateway and you wish to begin using GWA simply complete the steps below.
 
