@@ -176,7 +176,7 @@ In some cases, API owners allow all developers to have access by default. These 
 
 Once you have confirmed that the API owner contacted step 3 has provided you with access you can click the 'Get API key' button shown in the figure above. You may be asked to log in with your GitHub account if you have not already as well as to authorize the use of your API key.
 
-**By default, developer API keys expire after 90 days**. To create a new API key, click on the 'Create API key' button. The age of each API key is shown next to the key in GWA. You do not need to request API access again, simply refresh the API key after 90 days.
+**By default, developer API keys expire after 90 days**. GWA will create a new API key for you prior to this expiry and list it in your API key list. The age of each API key is shown next to each key in GWA. You do not need to request API access again, simply adopt the new API key.
 
 ![](https://raw.githubusercontent.com/bcgov/gwa/master/img/Modal_v3.jpg)
 
