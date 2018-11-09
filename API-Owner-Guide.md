@@ -66,7 +66,7 @@ DataBC will send you an email when your IDIR account is granted access to the GW
 
 ### Endpoint Page
 
-The first page you will see lists the endpoints which you have permissions to manage. If you do not see your API listed email [data@gov.bc.ca](mailto:data@gov.bc.ca) to confirm your access. You can return to this list at any time by clicking the &#39;Endpoints&#39; hyperlink found on the top left of the screen.
+On the first page you will see lists the endpoints which you have permissions to manage. If you do not see your API listed email [data@gov.bc.ca](mailto:data@gov.bc.ca) to confirm your access. You can return to this list at any time by clicking the &#39;Endpoints&#39; hyperlink found on the top left of the screen.
 
 You will also see your IDIR user name listed in the top right corner of the screen. Just next to your user name is a log out button.
 
