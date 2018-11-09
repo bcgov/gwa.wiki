@@ -65,7 +65,7 @@ Developer API keys are designed to support exploration and the development of sc
 applications. If you are building an application for the Province of B.C. you
 can use your developer API key for testing and development. Once the application
 code is delivered to the Province of B.C. the respective Ministry will begin to
-make use of their own API key granted to the API(s).
+make use of their own **_production_** API key granted to the API(s).
  
 
 ### BC Government on GitHub
