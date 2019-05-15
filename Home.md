@@ -1,1 +1,1 @@
-Welcome to the gwa wiki!
+[API Registration Guide](https://github.com/bcgov/argg-ui/wiki/API-Registration-Guide)
